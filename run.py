@@ -1,4 +1,4 @@
-from procureai.pipeline import load_data, write_outputs
+from pipeline import load_data, write_outputs
 
 if __name__ == "__main__":
     data = load_data()

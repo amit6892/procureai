@@ -18,7 +18,6 @@ They can use this tool to:
 - Compare prices from multiple suppliers.
 - Understand the actual cost after considering GST and freight.
 - Identify missing information or differences in product specifications.
-- Check delivery time, payment terms and quotation validity.
 - Prepare a comparison report for internal review and approval.
 
 ## 3. What Can Go Wrong?
@@ -34,31 +33,9 @@ There are a few things that need special attention:
 
 To avoid these problems, the tool will highlight uncertain information and important differences instead of making assumptions.
 
-## 4. What I Will Not Build
-
-For this prototype, I will keep the solution simple and focused.
-
-- I will not build a complete procurement management system.
-- I will not automatically approve or select a supplier.
-- I will not place purchase orders or contact suppliers.
-- I will not assume that a cheaper product is always the best option.
-- I will not rely completely on AI for price calculations or important purchasing decisions.
-
 The final decision will remain with the procurement team.
 
-## 5. How Will I Know It Works?
+## 4. How Will I Know It Works?
 
 I will test the solution using all five supplier quotations provided in the assessment.
-
-I will check whether:
-
-- Prices are correctly converted into comparable units.
-- GST and freight are handled correctly.
-- All suppliers and quoted items appear in the comparison.
-- Missing quotations and specification differences are highlighted.
-- Delivery and payment conditions are checked against the RFQ.
-- The final report gives enough information for a buyer to understand the issues.
-
-I will also test incorrect, missing and unclear information to see whether the system identifies these cases instead of silently producing incorrect results.
-
-**Expected outcome:** A simple tool that reduces manual comparison work, makes important differences easier to identify and helps procurement teams make more informed decisions. All final figures and supplier decisions will be verified by a human before approval.
+ 

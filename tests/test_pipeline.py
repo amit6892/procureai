@@ -1,4 +1,11 @@
-from pipeline import load_data, build_comparison, normalise_unit_rate
+import sys
+from pathlib import Path
+
+# Add the project root to Python's import path
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(PROJECT_ROOT))
+
+from pipeline import (load_data, build_comparison, normalise_unit_rate)
 
 def test_unit_conversions():
     assert normalise_unit_rate({"unit_rate":1950,"rate_basis":"per metre excl GST","metres_per_assembly":2}) == 3900

@@ -1,4 +1,4 @@
-from procureai.pipeline import load_data, build_comparison, normalise_unit_rate
+from pipeline import load_data, build_comparison, normalise_unit_rate
 
 def test_unit_conversions():
     assert normalise_unit_rate({"unit_rate":1950,"rate_basis":"per metre excl GST","metres_per_assembly":2}) == 3900

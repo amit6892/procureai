@@ -1,0 +1,183 @@
+{
+  "rfq": {
+    "id": "RFQ-HP-2026-114",
+    "currency": "INR",
+    "gst_rate": 0.18,
+    "delivery_max_days": 21,
+    "validity_min_days": 30,
+    "payment_required": "30 days from receipt",
+    "freight_required": "included / delivered to mine stores",
+    "items": [
+      {
+        "item": 1,
+        "description": "Hydraulic hose assembly, 1 inch bore, 2 metre length, with end fittings",
+        "qty": 120,
+        "unit": "nos"
+      },
+      {
+        "item": 2,
+        "description": "Spherical roller bearing, designation 22320 EK (tapered bore)",
+        "qty": 40,
+        "unit": "nos",
+        "approved_makes": [
+          "SKF",
+          "FAG",
+          "NSK",
+          "Timken"
+        ]
+      },
+      {
+        "item": 3,
+        "description": "Lithium complex EP grease, NLGI grade 2, 18 kg pail",
+        "qty": 60,
+        "unit": "pails"
+      }
+    ]
+  },
+  "suppliers": [
+    {
+      "name": "Apex Industrial Supplies",
+      "quote_date": "2026-11-12",
+      "items": [
+        {
+          "item": 1,
+          "unit_rate": 3850,
+          "rate_basis": "per unit excl GST"
+        },
+        {
+          "item": 2,
+          "unit_rate": 14200,
+          "rate_basis": "per unit excl GST",
+          "make": "SKF",
+          "designation": "22320 EK"
+        },
+        {
+          "item": 3,
+          "unit_rate": 9800,
+          "rate_basis": "per pail excl GST",
+          "grade": "NLGI 2"
+        }
+      ],
+      "gst": "extra 18%",
+      "freight": "included",
+      "delivery_days": 18,
+      "validity_days": 45,
+      "payment": "30 days from receipt"
+    },
+    {
+      "name": "Bharat Bearings and Hose Co.",
+      "quote_date": "2026-11-12",
+      "items": [
+        {
+          "item": 1,
+          "unit_rate": 1950,
+          "rate_basis": "per metre excl GST",
+          "metres_per_assembly": 2
+        },
+        {
+          "item": 2,
+          "unit_rate": 138000,
+          "rate_basis": "per 10 pieces excl GST",
+          "pack_qty": 10,
+          "make": "FAG",
+          "designation": "22320 EK"
+        },
+        {
+          "item": 3,
+          "unit_rate": 9400,
+          "rate_basis": "per pail excl GST",
+          "grade": "NLGI 2"
+        }
+      ],
+      "gst": "extra 18%",
+      "freight": "extra approx 3% of basic",
+      "delivery_days": 15,
+      "validity_days": 7,
+      "payment": "30 days from receipt"
+    },
+    {
+      "name": "Kalinga Traders",
+      "quote_date": "2026-11-13",
+      "items": [
+        {
+          "item": 1,
+          "unit_rate": 3700,
+          "rate_basis": "per unit excl GST"
+        },
+        {
+          "item": 2,
+          "unit_rate": 14750,
+          "rate_basis": "per unit incl GST",
+          "make": "SKF",
+          "designation": "22320 EK"
+        }
+      ],
+      "gst": "item 2 inclusive; extra where not included",
+      "freight": "FOR destination (assumed included; confirm)",
+      "delivery_days": 20,
+      "validity_days": 30,
+      "payment": "30 days"
+    },
+    {
+      "name": "Sunrise Engineering",
+      "quote_date": "2026-11-11",
+      "items": [
+        {
+          "item": 1,
+          "unit_rate": 3990,
+          "rate_basis": "per unit excl GST",
+          "ocr_original": "3,99O"
+        },
+        {
+          "item": 2,
+          "unit_rate": 13950,
+          "rate_basis": "per unit excl GST",
+          "make": "NSK",
+          "designation": "22320 EK"
+        },
+        {
+          "item": 3,
+          "unit_rate": 9650,
+          "rate_basis": "per pail excl GST",
+          "grade": "NLGI 2"
+        }
+      ],
+      "gst": "extra 18%",
+      "freight": "included",
+      "delivery_days": 35,
+      "validity_days": 30,
+      "payment": "30 days"
+    },
+    {
+      "name": "Meridian Supply Co.",
+      "quote_date": "2026-11-14",
+      "items": [
+        {
+          "item": 1,
+          "unit_rate": 3600,
+          "rate_basis": "per unit excl GST"
+        },
+        {
+          "item": 2,
+          "unit_rate": 9900,
+          "rate_basis": "per unit excl GST",
+          "make": "TQ",
+          "designation": "22320 CC/W33",
+          "equivalent_claim": true
+        },
+        {
+          "item": 3,
+          "unit_rate": 8700,
+          "rate_basis": "per pail excl GST",
+          "grade": "NLGI 3"
+        }
+      ],
+      "gst": "extra 18%",
+      "freight": "included",
+      "delivery_days": 14,
+      "validity_days": 60,
+      "payment": "100% advance",
+      "price_firm": false
+    }
+  ]
+}

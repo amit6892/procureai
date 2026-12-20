@@ -1,0 +1,16 @@
+item,description,required_qty,supplier,quoted,normalised_unit_ex_gst_inr,basic_total_inr,gst_inr,freight_estimate_inr,landed_total_inr,freight_basis,notes
+1,"Hydraulic hose assembly, 1 inch bore, 2 metre length, with end fittings",120,Apex Industrial Supplies,True,3850.0,462000.0,83160.0,0.0,545160.0,Included / assumed included,
+2,"Spherical roller bearing, designation 22320 EK (tapered bore)",40,Apex Industrial Supplies,True,14200.0,568000.0,102240.0,0.0,670240.0,Included / assumed included,
+3,"Lithium complex EP grease, NLGI grade 2, 18 kg pail",60,Apex Industrial Supplies,True,9800.0,588000.0,105840.0,0.0,693840.0,Included / assumed included,
+1,"Hydraulic hose assembly, 1 inch bore, 2 metre length, with end fittings",120,Bharat Bearings and Hose Co.,True,3900.0,468000.0,84240.0,14040.0,566280.0,Approx. 3% freight estimate,
+2,"Spherical roller bearing, designation 22320 EK (tapered bore)",40,Bharat Bearings and Hose Co.,True,13800.0,552000.0,99360.0,16560.0,667920.0,Approx. 3% freight estimate,
+3,"Lithium complex EP grease, NLGI grade 2, 18 kg pail",60,Bharat Bearings and Hose Co.,True,9400.0,564000.0,101520.0,16920.0,682440.0,Approx. 3% freight estimate,
+1,"Hydraulic hose assembly, 1 inch bore, 2 metre length, with end fittings",120,Kalinga Traders,True,3700.0,444000.0,79920.0,0.0,523920.0,Included / assumed included,
+2,"Spherical roller bearing, designation 22320 EK (tapered bore)",40,Kalinga Traders,True,12500.0,500000.0,90000.0,0.0,590000.0,Included / assumed included,GST-inclusive source rate converted to ex-GST
+3,"Lithium complex EP grease, NLGI grade 2, 18 kg pail",60,Kalinga Traders,False,,,,,,,Not quoted
+1,"Hydraulic hose assembly, 1 inch bore, 2 metre length, with end fittings",120,Sunrise Engineering,True,3990.0,478800.0,86184.0,0.0,564984.0,Included / assumed included,"OCR rate interpreted as 3,990; verify original"
+2,"Spherical roller bearing, designation 22320 EK (tapered bore)",40,Sunrise Engineering,True,13950.0,558000.0,100440.0,0.0,658440.0,Included / assumed included,
+3,"Lithium complex EP grease, NLGI grade 2, 18 kg pail",60,Sunrise Engineering,True,9650.0,579000.0,104220.0,0.0,683220.0,Included / assumed included,
+1,"Hydraulic hose assembly, 1 inch bore, 2 metre length, with end fittings",120,Meridian Supply Co.,True,3600.0,432000.0,77760.0,0.0,509760.0,Included / assumed included,
+2,"Spherical roller bearing, designation 22320 EK (tapered bore)",40,Meridian Supply Co.,True,9900.0,396000.0,71280.0,0.0,467280.0,Included / assumed included,Supplier claims equivalent; not accepted as technical match
+3,"Lithium complex EP grease, NLGI grade 2, 18 kg pail",60,Meridian Supply Co.,True,8700.0,522000.0,93960.0,0.0,615960.0,Included / assumed included,

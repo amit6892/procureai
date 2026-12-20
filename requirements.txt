@@ -1,0 +1,11 @@
+pandas>=2.2,<3
+numpy>=1.26
+sentence-transformers>=3.0
+faiss-cpu>=1.8
+langchain>=0.3
+langchain-community>=0.3
+langchain-huggingface>=0.1
+transformers>=4.44
+torch
+sentencepiece
+pytest>=8

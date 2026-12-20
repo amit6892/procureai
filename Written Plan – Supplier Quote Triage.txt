@@ -1,0 +1,64 @@
+# Written Plan – Supplier Quote Triage
+
+**Project:** ProcureAI – Intelligent Supplier Quote Triage
+
+## 1. The Problem
+
+In procurement, suppliers send quotations in different formats, such as emails, Excel sheets, tables and scanned PDFs. Comparing these quotations manually takes a lot of time and can lead to mistakes.
+
+For example, one supplier may quote a price per metre, another per unit, and another may include GST in the price. Freight charges, delivery timelines and product specifications can also be different.
+
+The goal is to build a small tool that helps the procurement team compare supplier quotations in one place and highlights anything that needs attention before making a purchase decision.
+
+## 2. Who Will Use It?
+
+The main users will be procurement executives, buyers and procurement managers.
+
+They can use this tool to:
+- Compare prices from multiple suppliers.
+- Understand the actual cost after considering GST and freight.
+- Identify missing information or differences in product specifications.
+- Check delivery time, payment terms and quotation validity.
+- Prepare a comparison report for internal review and approval.
+
+## 3. What Can Go Wrong?
+
+There are a few things that need special attention:
+
+- **Wrong price interpretation:** A supplier may quote per 10 pieces instead of per piece.
+- **GST confusion:** Some suppliers may include GST while others show it separately.
+- **Missing charges:** Freight or other additional costs may not be included.
+- **Product mismatch:** A supplier may offer a different brand or product specification.
+- **Document reading errors:** Scanned PDFs or unclear text may be interpreted incorrectly.
+- **Missing information:** A supplier may not provide a price or important commercial details.
+
+To avoid these problems, the tool will highlight uncertain information and important differences instead of making assumptions.
+
+## 4. What I Will Not Build
+
+For this prototype, I will keep the solution simple and focused.
+
+- I will not build a complete procurement management system.
+- I will not automatically approve or select a supplier.
+- I will not place purchase orders or contact suppliers.
+- I will not assume that a cheaper product is always the best option.
+- I will not rely completely on AI for price calculations or important purchasing decisions.
+
+The final decision will remain with the procurement team.
+
+## 5. How Will I Know It Works?
+
+I will test the solution using all five supplier quotations provided in the assessment.
+
+I will check whether:
+
+- Prices are correctly converted into comparable units.
+- GST and freight are handled correctly.
+- All suppliers and quoted items appear in the comparison.
+- Missing quotations and specification differences are highlighted.
+- Delivery and payment conditions are checked against the RFQ.
+- The final report gives enough information for a buyer to understand the issues.
+
+I will also test incorrect, missing and unclear information to see whether the system identifies these cases instead of silently producing incorrect results.
+
+**Expected outcome:** A simple tool that reduces manual comparison work, makes important differences easier to identify and helps procurement teams make more informed decisions. All final figures and supplier decisions will be verified by a human before approval.
